@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex Card</title>
+    <link rel="stylesheet" href="./src/css/styles.css">
+  </head>
+
+  <body>
+
+    <!-- TARJETA CON INFORMACIÓN GENERAL DEL POKÉMON -->
+    
+    <div class="pokedex-card">
+      
+      <div class="inner-screen">
+        <div class="header-section">
+          <div class="info-left">
+            <p id="pokemon-id">#---</p>
+            <h1 id="pokemon-name">Cargando...</h1>
+          </div>
+          <div class="types"></div>
+        </div>
+        
+        <div class="image-section-centered">
+          <div class="circle-container">
+            <img id="pokemon-img" src="" alt="Cargando Pokémon">
+          </div>
+        </div>
+      </div>
+      
+      <div class="nav-container">
+        <button id="prev" class="nav-btn">◀</button>
+        <button id="next" class="nav-btn">▶</button>
+      </div>
+    </div>
+
+    <!-- MODAL CON INFORMACIÓN DETALLADA DEL POKÉMON -->
+    <div id="pokemon-modal" class="modal hidden">
+      <div class="modal-content">
+        <button id="close-modal" class="close-btn" aria-label="Cerrar">&times;</button>
+        
+        <div class="modal-header">
+          <p id="modal-id">#000</p>
+          <h2 id="modal-name">Nombre</h2>
+        </div>
+        
+        <div class="modal-body">
+          <div class="modal-circle">
+            <img id="modal-img" src="" alt="Detalle Pokémon">
+          </div>
+          
+          <div class="stats-container">
+            <div class="physical-info">
+              <div><span>Altura:</span> <strong id="modal-height">0.0m</strong></div>
+              <div><span>Peso:</span> <strong id="modal-weight">0.0kg</strong></div>
+            </div>
+            
+            <div class="abilities-section">
+              <h3>Habilidades</h3>
+              <ul id="modal-abilities"></ul>
+            </div>
+            
+            <div class="stats-section">
+              <h3>Estadísticas</h3>
+              <ul id="modal-stats"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+
+</html>
